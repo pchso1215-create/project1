@@ -1,0 +1,38 @@
+.gnb {
+    position: absolute;
+    display: flex;
+    z-index: 2;
+}
+
+.gnb>li {
+    padding: 20px;
+    min-width: 150px;
+    background-color: aquamarine;
+}
+
+.gnb>li>a {
+    display: block;
+    background-color: blueviolet;
+}
+
+.gnb>li:hover .sub_gnb {
+    display: block;
+}
+
+.sub_gnb {
+    display: none;
+    background-color: antiquewhite;
+}
+
+.sub_gnb>li {
+    border-bottom: 1px solid red;
+}
+
+.box {
+    position: relative;
+    z-index: 1;
+    top: 60px;
+    width: 100%;
+    height: 300px;
+    background-color: lawngreen;
+}

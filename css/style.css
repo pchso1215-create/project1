@@ -1,0 +1,33 @@
+header {
+    width: 100%;
+    /* height: 0; */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+header ul {
+    display: flex;
+    justify-content: center;
+}
+
+header ul>li {
+    padding: 20px;
+}
+
+section {
+    border: 1px solid blue;
+    width: 100%;
+    height: 100vh;
+    padding-top: 100px;
+    box-sizing: border-box;
+    /*나중에 필요 없을 시 제거 하기*/
+}
+
+.test {
+    height: 100px;
+    background-color: lavenderblush;
+}
